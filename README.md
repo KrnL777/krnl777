@@ -31,13 +31,3 @@
 
 <h1 align="center">🛠️ Projects</h1>
 
----
-<h1 align="center">🏆 Certifications</h1>
-<h1>Cyberwarfare</h1>
-<p align="left"> 
-  <img src="https://img.shields.io/badge/WEB--RTA-Web_Red_Team_Analyst-darkred?style=for-the-badge"/> 
-  <img src="https://img.shields.io/badge/API--RTA-API_Red_Team_Analyst-darkred?style=for-the-badge"/> 
-  <img src="https://img.shields.io/badge/CRTA-Certified_Red_Team_Analyst-darkred?style=for-the-badge"/> 
-  <img src="https://img.shields.io/badge/AD--RTS-Active_Directory_Red_Team_Specialist-darkred?style=for-the-badge"/> 
-  <h1>OpenSecurityTraining2</h1>
-  <p align="left"> <img src="https://img.shields.io/badge/OST2-x86--64_Assembly-black?style=for-the-badge"/> </p>
