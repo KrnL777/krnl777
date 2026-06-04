@@ -27,7 +27,4 @@
   <img src="https://img.shields.io/badge/pwntools-333333?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
 
----
-
-<h1 align="center">🛠️ Projects</h1>
 
