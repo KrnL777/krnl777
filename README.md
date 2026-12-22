@@ -12,3 +12,5 @@ reverse engineering and security research.
 > - [Malware Development](https://github.com/KrnL777/Malware_Development)
 > - [Malware Detection Engineering](https://github.com/KrnL777/Malware_Detection_Engineering)
 ## Tools
+> - [ByteForge](https://github.com/KrnL777/ByteForge)
+> - [Ascii Art Generator](https://github.com/KrnL777/Ascii-art-generator)
